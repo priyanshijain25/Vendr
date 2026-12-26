@@ -6,7 +6,7 @@ def create_user(db: Session, user: schemas.UserCreate):
     db_user = models.User(
         name=user.name,
         email=user.email,
-        password=user.password
+        password=auth.hash_password(user.password)
     )
     db.add(db_user)
     db.commit()
