@@ -5,8 +5,6 @@ A smart campus vending platform. Students can find nearby vending machines, chec
 
 **Live demo:** https://parallex-eight.vercel.app
 
-Built for a hackathon by team Parallex.
-
 ## Problem
 
 Students often walk to a vending machine only to find that the item they want is out of stock, and vendors have no clear picture of what is in demand.
