@@ -4,7 +4,6 @@
 A smart campus vending platform. Students can find nearby vending machines, check stock in real time, pay online and request items that have run out.
 
 **Live demo:** https://parallex-eight.vercel.app
-- [Demo video](https://drive.google.com/file/d/1kAfK4N5LkcBTmLt4f9bVB-TqhRZRF2M5/view?usp=sharing)
 - [Ideation documents](https://drive.google.com/drive/folders/1JdpVYh9BIC3oNsiz-77BEzYynTnz2Ypj?usp=sharing)
 
 ## Problem
